@@ -1,0 +1,31 @@
+clashroyalAI-portable
+
+Original contributions to this project are distributed under the Apache
+License, Version 2.0. Third-party code and materials retain their own terms.
+
+ClashMaster — https://github.com/rajerthat1/ClashMaster
+Copyright (c) 2026 Raj Kashyap
+MIT. See docs/ClashMaster-LICENSE.txt and data/LICENSE.
+Adapted portions of public state, motion, evolution and result readers,
+and game step support in the native build. The local static tables also
+come from this project. Commit 22dbca03d429b0e4ed04de213d2207b1108d171f.
+
+cr-rl-public — https://github.com/Superbaaaaber/cr-rl-public
+Copyright (c) 2026 zhangjianingmartin
+MIT. See vendor/cr-rl-public/LICENSE.
+Selected policy, environment and model files.
+Commit 1e48faccf10f1465d4a88dd018959aafec7eeb0a.
+
+RoyaleViser — https://github.com/RoyaleGym/RoyaleViser
+Copyright (c) 2026 RoyaleGym contributors
+MIT. See vendor/RoyaleViser-review/LICENSE.
+Selected frame model and card mappings.
+Commit d56f8fd4c76b112659d8a7a9582a5aaa3d7c21ba.
+
+RoyaleBot (RoyaleGym) informed early integration research. The active
+project does not distribute its probe or use its Python client.
+
+This license does not grant rights to game software, game data, trademarks,
+model weights, or separately obtained development tools. Local deployment
+bundles may include Android platform tools. See bin/adb/NOTICE.txt when
+present. This project is not affiliated with or endorsed by Supercell.

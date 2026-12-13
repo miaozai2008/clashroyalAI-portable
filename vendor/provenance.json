@@ -1,0 +1,7 @@
+{
+  "data/competitive-16.635": "ClashMaster@22dbca03d429b0e4ed04de213d2207b1108d171f",
+  "RoyaleViser-review": "d56f8fd4c76b112659d8a7a9582a5aaa3d7c21ba",
+  "cr-rl-public": "1e48faccf10f1465d4a88dd018959aafec7eeb0a",
+  "cr-rl-public-release": "weights-2026-10-31",
+  "note": "Minimal runtime snapshots of RoyaleViser frame model/cards, cr-rl-public policy and 16.635 static game data. Per-file hashes are in bundle-manifest.json."
+}

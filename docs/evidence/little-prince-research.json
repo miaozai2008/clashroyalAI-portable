@@ -1,0 +1,57 @@
+{
+  "schema": "firstlight-little-prince-evidence/1",
+  "date": "2026-12-08",
+  "engine_sha256": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "manual_user_actions": true,
+  "automated_actions_sent": false,
+  "observed_actor": 1,
+  "source_sha256": {
+    "commands.jsonl": "759991ee39aea0d5c2fc04b72c615d9af9e4dfcde4caeba23544b59da087c82f",
+    "frames.jsonl": "23e986b99f4133959247f5ab9353337cf6e3d2951bcb04306c195b8248030d13",
+    "towers.jsonl": "14f315d2a3ee91713d64550e5a06586e24691409a113dbd8c1f1d11f6bf45713"
+  },
+  "full_state_samples": 135,
+  "commands": [
+    {
+      "type": 153,
+      "vtable": "0x1a29748",
+      "tick": 174,
+      "source": "client",
+      "result": 1
+    },
+    {
+      "type": 189,
+      "vtable": "0x1a29bc8",
+      "tick": 291,
+      "source": "client",
+      "result": 1
+    },
+    {
+      "type": 153,
+      "vtable": "0x1a29748",
+      "tick": 417,
+      "source": "client",
+      "result": 1
+    }
+  ],
+  "characters": {
+    "LittlePrince": {
+      "data_id": 2349794045,
+      "data_type": 34,
+      "card_id": 26000093,
+      "first_observed_tick": 195,
+      "last_observed_tick": 684
+    },
+    "ChampionGuard": {
+      "data_id": 996533940,
+      "data_type": 34,
+      "card_id": 26000093,
+      "first_observed_tick": 330,
+      "last_observed_tick": 684
+    }
+  },
+  "second_deployment_verified": false,
+  "death_reset_verified": false,
+  "automatic_ability_execution_verified": false,
+  "note": "User reports Little Prince and guard destroyed the low-level training king before a second deployment. Logs are local only; no native ability runtime telemetry was available."
+}

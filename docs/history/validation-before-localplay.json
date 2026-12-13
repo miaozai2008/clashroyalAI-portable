@@ -1,0 +1,217 @@
+{
+  "player_view_gate_20261213": {
+    "reader_sha256": "85ee29731857cccb0af75493464f7b24aeb1be74d0795084a94e9f971fc82d34",
+    "runtime_validation_evidence": "docs/evidence/player-view-gate.json",
+    "pytest_passed": 427
+  },
+  "deployment_cleanup_20261211": {
+    "removed_apks": 1,
+    "removed_files": 15433,
+    "reclaimed_bytes": 1155569791,
+    "local_report": "build/validation-history/deployment-cleanup-20261211.json",
+    "retained_apks": ["current", "jni_rebuild_base"],
+    "pytest_passed": 278,
+    "ndk_rebuilds_match": ["candidate cr-state-reader", "current libroyalebot.so"],
+    "historical_batch_replay_verified": [203000000, 203000018]
+  },
+  "same_card_hero_controller_handoff": {
+    "date": "2026-12-12",
+    "status": "shipped_read_only_live_and_offline_replay",
+    "reader_sha256": "ed02386a1ba8d582336973bb650518e0c7dbd54ff8f47b33f7611dc582d22b99",
+    "runtime_validated": true,
+    "ndk_rebuild_identical": true,
+    "manual_training": {
+      "card_id": 203000000,
+      "owner": 1,
+      "full_frames": 578,
+      "full_state_errors": 0,
+      "decisions_replayed_exactly_without_royalebot": 561,
+      "two_live_frames": 139,
+      "handoff_ticks": [717, 1297, 2728],
+      "manual_skill": {"previous_uid": 5000011, "current_uid": 5000024, "ready_tick": 717, "spent_tick": 777, "charges": [1, 0]},
+      "terminal_tick": 2898
+    },
+    "mid_match_reader_only": {
+      "full_frames": 248,
+      "full_state_errors": 0,
+      "two_live_frames": 65,
+      "newest_died_first_tick": 1713,
+      "old_only_frames_without_skill": 54,
+      "old_gone_tick": 1983,
+      "model_frames": 0,
+      "reason": "joined after tower loss"
+    },
+    "offline_only": ["three simultaneous sources across 26 cards and two seats", "queued and in-flight skill handoff"],
+    "automatic_actions_sent_in_live_tests": 0,
+    "pytest_passed": 340
+  },
+  "workspace_cleanup_20261211": {
+    "removed_apks": 5,
+    "removed_files": 2014,
+    "reclaimed_bytes": 4255958921,
+    "local_report": "build/validation-history/cleanup-20261211.json",
+    "retained_apks": ["current", "jni_rebuild_base", "previous_complete_rollback"],
+    "pytest_passed": 277,
+    "native_rebuilds_match_shipped": ["cr-state-reader", "libroyalebot.so"],
+    "historical_batch_replay_verified": [203000000, 203000018]
+  },
+  "public_battle_inputs": {
+    "date": "2026-12-11",
+    "status": "motion_and_deployment_live_validated_ability_cost_replayed",
+    "reader_sha256": "f85f147883aaeb761b6e49619b6f76e079a44e39e28f5a8740f1d3a8e4e3fd50",
+    "captured_frames": 228,
+    "unit_and_building_samples": 1730,
+    "native_deployment_samples": 1730,
+    "adjacent_tick_velocity_samples": 1693,
+    "public_ability_marker_cards": 26,
+    "mini_pekka_upgrade_replay": {
+      "card_id": 203000018,
+      "without_enemy_chef": {"tick": 765, "max_hp_before": 2220, "max_hp_after": 2959, "cost": 1},
+      "chef_cooking_resets": [750, 1220],
+      "combined_chef_target_cases": "synthetic_regression"
+    },
+    "pytest_passed": 277
+  },
+  "special_heroes": {
+    "date": "2026-12-11",
+    "status": "enabled_for_field_testing",
+    "new_cards": 9,
+    "manual_read_only_capture_and_model_replay": [203000002, 203000088],
+    "model_frames_replayed": 217,
+    "pytest_passed": 263,
+    "evidence": "docs/evidence/special-heroes-validation.json",
+    "prepared_apk_installed_in_validation": false
+  },
+  "hero_batch_preparation": {
+    "date": "2026-12-10",
+    "status": "enabled_for_normal_play_with_field_testing",
+    "candidates": 11,
+    "controlled_training_verified": [203000000, 203000018],
+    "enabled_for_field_testing": 9,
+    "evidence": "docs/evidence/hero-batch-validation.json",
+    "pytest_passed": 204,
+    "research_apk_report": "build/validation-history/hero-batch-apk-report.json",
+    "research_reader_report": "build/validation-history/hero-batch-reader-manifest.json",
+    "plan": "docs/OWN_HERO_FORMS.md#批量验收"
+  },
+  "own_hero_forms": {
+    "date": "2026-12-10",
+    "status": "hero_ice_wizard_deployment_and_ability_passed",
+    "scope": "Nulls Royale 16.635.1, MuMu Android 12 x86_64, training camp, actor=1, controlled deployment and ability",
+    "evidence": "docs/evidence/ice-wizard-hero-validation.json"
+  },
+  "own_evolution": {
+    "date": "2026-12-10",
+    "status": "knight_full_cycle_and_autoplay_passed",
+    "scope": "Nulls Royale 16.635.1, MuMu Android 12 x86_64, training camp, actor=1. Other evolution cards have not been individually verified live.",
+    "evidence": "docs/evidence/own-evolution-validation.json",
+    "pytest_passed": 127,
+    "device_check": "passed",
+    "offline_bundle_and_isolated_export_model_load": "passed"
+  },
+  "date": "2026-12-09",
+  "status": "mighty_miner_controlled_deployment_ability_and_bomb_passed",
+  "python": "3.12.11 64-bit",
+  "tests_passed": 178,
+  "tests_skipped": 0,
+  "model_load": "passed",
+  "device_check": "passed, including installed APK SHA-256 and native capability negotiation",
+  "model_checkpoint_id": "1bd96b9c7c7942fbaa0b4c572088a2ec",
+  "prepared_apk_sha256": "cad7db8dbe26e1750ab53fbbb3dbdec9a7c68df7aea1992cda7a5c560162558f",
+  "reader_rebuild": "NDK r27d / x86_64 / API31; 250ms MightyMiner controller state and typed no-health bomb inputs validated",
+  "hero_evidence": "docs/evidence/mighty-miner-validation.json",
+  "runtime_entrypoint_smoke": {
+    "mode": "observe",
+    "stop_reason": "runtime_limit",
+    "actions_sent": 0,
+    "match_observed": false
+  },
+  "powershell_parse": "passed",
+  "documentation_local_links_and_json": "passed",
+  "native_protocol_fuzz": "5 cards x 100000 malformed-input canaries and truncation checks passed",
+  "default_model_or_sampling_changed": false,
+  "wait_issue_fixed": false,
+  "scope": "MightyMiner controlled owner=1 deployment/skill/stable UID lane switch/bomb; previous four-card native baselines retained; five-card both-owner offline model/executor/coordinator coverage",
+  "unverified": [
+    "full default-policy hero battle after final integration",
+    "actual owner=0 match",
+    "same-match death and redeploy",
+    "long runs and all status effects",
+    "native ARM64 device",
+    "fresh LittlePrince match with champion-ability-2 APK",
+    "fresh native regressions of previous four heroes on MightyMiner APK"
+  ],
+  "export_validation": {
+    "status": "passed",
+    "method": "fresh export to new directory with spaces; isolated Python -I --verify-bundle --check",
+    "files_verified": 441,
+    "model_checkpoint_id": "1bd96b9c7c7942fbaa0b4c572088a2ec"
+  },
+  "previous_deployment_validation": {
+    "date": "2026-12-08",
+    "status": "offline_checks_passed_manual_gameplay_pending",
+    "python": "3.12.11 x64",
+    "runtime": "Fresh venv, fixed requirements and transitive constraints; no old .pth links",
+    "tests_passed": 69,
+    "tests_skipped": 0,
+    "pip_check": "passed",
+    "setup_script": "passed",
+    "model_load": "passed",
+    "model_checkpoint_id": "1bd96b9c7c7942fbaa0b4c572088a2ec",
+    "relocation": "Exported to another directory containing a space; isolated Python mode verified bundle hashes and loaded model",
+    "reader_rebuild": "NDK r27d x86_64 build exactly matches shipped reader SHA-256 fd4b374172c1df9432d372c19143a79bb7490f70b4dc9b3f8ef77dba49dfcb0c",
+    "powershell_parse": "passed",
+    "stop_entrypoint": "passed",
+    "device_check": "not_connected_at_check_time; no match, app reinstall or emulator UI action performed",
+    "manual_pending": [
+      "ordinary-card battle",
+      "exit Training Camp to lobby",
+      "chef/duchess state",
+      "stop automatic play"
+    ],
+    "cleanup": "Completed on user instruction after moving to D:/src/FirstLight-Portable; private recovery retained; emulator/game untouched",
+    "subsequent_feedback": "User reported prolonged WAIT, paused investigation, moved bundle to D:/src, and authorized cleanup. This does not mean WAIT is fixed.",
+    "development_handoff_validation": {
+      "runtime_behavior_changed": false,
+      "new_inspector_tests_passed": 3,
+      "existing_runtime_suite": "69 passed before this documentation/tool-only addition; not unnecessarily rerun",
+      "inspector_real_log_smoke_test": "passed; no model or device connection",
+      "documentation_local_links_and_json": "passed",
+      "migration_inventory": "New docs, aggregate evidence, log inspection tool and tests included; raw logs and build artifacts excluded"
+    },
+    "relocation_cleanup_validation": {
+      "directory": "D:/src/FirstLight-Portable",
+      "model_load_after_old_workspace_removal": "passed",
+      "old_workspace_empty": true,
+      "duplicate_test_copy_removed": true,
+      "pr_worktrees_removed_after_patch_archive": true,
+      "independent_python_base": "%LOCALAPPDATA%/Programs/FirstLight-Python312",
+      "recovery": "private/README.md; default exports exclude private/",
+      "c_drive_free_increase_bytes": 25870458880
+    }
+  },
+  "little_prince_baseline_evidence": "docs/evidence/little-prince-validation.json",
+  "model_inference_and_skill_candidates": "five registered cards both owners; Miner readonly 127 + controlled 158 frame replay incl typed no-health bombs passed",
+  "previous_hero_evidence": "docs/evidence/hero-generalization-validation.json",
+  "reader_migration_handoff": {
+    "date": "2026-12-09",
+    "status": "plan_and_directory_maintenance_completed_reader_enhancement_not_implemented",
+    "plan": "docs/CLASHMASTER_READER_MIGRATION.md",
+    "upstream_commit": "22dbca03d429b0e4ed04de213d2207b1108d171f",
+    "static_evidence": "docs/evidence/clashmaster-static-audit.json",
+    "tests_passed": 178,
+    "tests_skipped": 0,
+    "powershell_parse": "passed",
+    "documentation_links_and_json": "passed",
+    "test_launchers": "six moved to tools/hero-tests; targets checked without executing actions",
+    "cleanup": "docs/DIRECTORY_MAINTENANCE.md; 5.064 GiB removed; in-use adb.log skipped",
+    "runtime_code_config_model_profile_apk_changed": false,
+    "device_or_game_actions_this_task": false,
+    "export_validation": {
+      "status": "passed",
+      "files_verified": 438,
+      "method": "fresh export; isolated Python -I --verify-bundle --check; checkpoint loaded; temporary export removed after validation",
+      "model_checkpoint_id": "1bd96b9c7c7942fbaa0b4c572088a2ec"
+    }
+  }
+}

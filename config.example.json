@@ -1,0 +1,20 @@
+{
+  "schema": "clashroyal-ai-portable/1",
+  "device": {
+    "serial": "127.0.0.1:16448",
+    "adb_server_port": 5039,
+    "expected_abi": "x86_64",
+    "lock_port": 27126
+  },
+  "paths": {
+    "adb": "bin/adb/adb.exe",
+    "python": ".venv/Scripts/python.exe",
+    "checkpoint": "models/ppo_step724051358.pt",
+    "logs": "runs"
+  },
+  "build": {
+    "ndk": "",
+    "java": "",
+    "build_tools": ""
+  }
+}

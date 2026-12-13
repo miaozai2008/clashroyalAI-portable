@@ -1,0 +1,63 @@
+{
+  "schema": "firstlight-little-prince-validation/1",
+  "date": "2026-12-09",
+  "platform": "MuMu Android12 x86_64 with ARM64 translation, root, no Play Store; Nulls 16.635.1",
+  "engine_sha256": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "apk_sha256": "2fa80b61b95481fa888602ca09848a5f090eeb91f9eadf35f2c127f5a52b6960",
+  "native_library_sha256": "27706f05234a238d696ce2b7dfa134a44e26693744809951d9c8b684f671a476",
+  "reader_sha256": "a3af818d76eec1f6e74205cdbe82cfa0eaaa0df0b3342dfcbad9ecafb2b449e7",
+  "card_id": 26000093,
+  "ability_id": "ChampGuardianAbility",
+  "actual_actor": 1,
+  "synthetic_actors": [
+    0,
+    1
+  ],
+  "controlled_flow": {
+    "sent": 2,
+    "native_accepted": 2,
+    "deployment_confirmed": 1,
+    "ability_confirmed": 1,
+    "rejected": 0,
+    "dropped": {},
+    "automatic_retries": 0
+  },
+  "inputs": {
+    "samples": 219,
+    "interval_ticks": {
+      "5": 211,
+      "6": 7
+    },
+    "read_errors": 0
+  },
+  "model_replay": {
+    "frames": 219,
+    "ability_candidate_frames": 32,
+    "first_candidate_tick": 512,
+    "last_candidate_tick": 667,
+    "decoded_actions": {
+      "wait": 201,
+      "play_card": 1
+    },
+    "checkpoint": "1bd96b9c7c7942fbaa0b4c572088a2ec"
+  },
+  "default_policy_changed": false,
+  "reads_opponent_private_state": false,
+  "native_protocol_validation": {
+    "truncation_checks": "passed",
+    "malformed_input_canaries": 100000,
+    "int64_boundary_roundtrip": "passed"
+  },
+  "unverified": [
+    "actual owner=0 match",
+    "death and redeployment within one match",
+    "all status effects and game modes",
+    "long continuous runs",
+    "native ARM64 device"
+  ],
+  "source_sha256": {
+    "controlled_flow_summary": "e959ef6612db3385b5c4d7a48e3b59fc9b7395d3dc5fb4e33bf5d295466ebf73",
+    "controlled_flow_events": "0f64619a043113fb435138a2638c45585c564faf4bc3935e07f20c46ab8768ce",
+    "native_root_inputs": "45a9f74a4ba0813ccdb3fb23d9094a36bbc140214bb3a855691347e9d5e6a649"
+  }
+}

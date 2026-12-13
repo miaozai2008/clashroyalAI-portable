@@ -1,0 +1,59 @@
+{
+  "schema": "own-hero-batch-live/1",
+  "date": "2026-12-10",
+  "registry_sha256": "a5230675ff79a4b845dd4a12a2fd588ade7cb397aa9e545b6562082671137df6",
+  "apk_sha256": "a087b958b785f928a8ab4b5be33345b60abac2ec26f925214cdfb06a7216d102",
+  "reader_sha256": "e45f36f851473a3f9d891b11b20a74f186b0816e29daf594c686b3da74799375",
+  "checkpoint_sha256": "eb93bd3b44cefc18a059682aff80e82b435087bab05e46120e83e60eed90fef5",
+  "verified": [
+    {
+      "card_id": 203000018,
+      "name": "MiniPekka",
+      "hero": "MiniPekkaHero",
+      "run": "hero-batch-20261210-210743",
+      "owner": 1,
+      "deployment_id": 1,
+      "deployment_ack_tick": 7,
+      "deployment_tick": 75,
+      "skill_id": 2,
+      "skill_ack_tick": 82,
+      "skill_cost": 1,
+      "skill_request_tick": 75,
+      "ready_tick": 75,
+      "spent_tick": 115,
+      "source_entity": 5000006,
+      "deck_slot": 1,
+      "model_form_and_ability_verified": true
+    },
+    {
+      "card_id": 203000000,
+      "name": "Knight",
+      "hero": "KnightHero",
+      "run": "hero-batch-20261210-210743",
+      "owner": 1,
+      "deployment_id": 3,
+      "deployment_ack_tick": 119,
+      "deployment_tick": 145,
+      "skill_id": 4,
+      "skill_ack_tick": 231,
+      "skill_cost": 2,
+      "skill_request_tick": 230,
+      "ready_tick": 230,
+      "spent_tick": 255,
+      "source_entity": 5000007,
+      "deck_slot": 2,
+      "model_form_and_ability_verified": true
+    }
+  ],
+  "field_test_card_ids": [
+    203000003,
+    203000006,
+    203000011,
+    203000014,
+    203000034,
+    203000038,
+    203000039,
+    203000042,
+    203000062
+  ]
+}

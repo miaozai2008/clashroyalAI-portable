@@ -1,0 +1,5 @@
+# Runtime versions used by this validated CPU model; vendored packages need no Git install.
+-c constraints.txt
+torch==2.5.1
+numpy==2.1.2
+msgspec==0.23.0

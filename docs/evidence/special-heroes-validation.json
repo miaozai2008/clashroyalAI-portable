@@ -1,0 +1,50 @@
+{
+  "schema": "own-special-heroes-validation/1",
+  "date": "2026-12-11",
+  "status": "enabled_for_field_testing",
+  "registry_sha256": "4e0677407259c689a31226a38b58f7d190e6c778ec1dd42039143a67967c595b",
+  "prepared_apk_sha256": "da7b6cfe28b60fac744bbb3997de6adbd0cab51b5f4d9a06ff25502f18adec39",
+  "reader_sha256": "319b969c71195493d41d9dca0cdda9bc20a81ddb40b5cd1aca633e74fcae2ff2",
+  "field_test_card_ids": [
+    26000069,
+    26000099,
+    26000103,
+    203000002,
+    203000017,
+    203000027,
+    203000076,
+    203000088,
+    203000107
+  ],
+  "scope": "Manual training camp skills, read-only capture, fixed checkpoint replay",
+  "session": "special-hero-runtime-fresh-20261210",
+  "native_commands_sent": 0,
+  "prepared_apk_installed_in_validation": false,
+  "manual_training_and_replay": {
+    "owner": 1,
+    "counts": {
+      "tensor_frames": 217,
+      "hero_hand_frames": 112,
+      "Goblin_dummy": 37,
+      "TombstoneHero_Monster_Active": 86,
+      "decisions": 200,
+      "candidate_203000002": 21,
+      "candidate_203000088": 7
+    },
+    "evidence": {
+      "203000002": {
+        "source_entity": 5000014,
+        "cost": 1,
+        "ready_tick": 386,
+        "spent_tick": 446
+      },
+      "203000088": {
+        "source_entity": 5000026,
+        "cost": 5,
+        "ready_tick": 626,
+        "transformed_tick": 661
+      }
+    },
+    "checkpoint_id": "cr-rl:ppo:step724051358:eb93bd3b44ce"
+  }
+}

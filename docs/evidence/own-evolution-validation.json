@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "build": "nulls-16.635.1",
+  "reader_sha256": "d20a4d454a2fcd9a3c1e250e1426f28735971d86d7746b1be96bce73ca7ca25d",
+  "checkpoint_sha256": "eb93bd3b44cefc18a059682aff80e82b435087bab05e46120e83e60eed90fef5",
+  "manual_training": {
+    "run": "evolution-knight-readonly-second-20261210",
+    "actor": 1,
+    "model_frames": 218,
+    "card_id": 26000000,
+    "native_and_model_transitions": [
+      {
+        "tick": 1,
+        "deck_slot": 0,
+        "progress": 0,
+        "required": 2,
+        "evolved_entity": null
+      },
+      {
+        "tick": 304,
+        "deck_slot": 0,
+        "progress": 1,
+        "required": 2,
+        "evolved_entity": null
+      },
+      {
+        "tick": 654,
+        "deck_slot": 0,
+        "progress": 2,
+        "required": 2,
+        "evolved_entity": null
+      },
+      {
+        "tick": 984,
+        "deck_slot": 0,
+        "progress": 0,
+        "required": 2,
+        "evolved_entity": {
+          "uid": 5000037,
+          "name": "Knight_EV1",
+          "data_id": 139000000,
+          "card_id": 13000000
+        }
+      }
+    ]
+  },
+  "autoplay_charge": {
+    "run": "autoplay-20261210-180626",
+    "origin_tick": 363,
+    "observed_charge_tick": 393,
+    "play_id": 93000003,
+    "royale_bot_ack": true,
+    "execution": {
+      "sent": 7,
+      "accepted": 7,
+      "hand_confirmed": 7,
+      "evolution_charge_confirmed": 1
+    }
+  },
+  "autoplay_evolved": {
+    "run": "autoplay-20261210-181028",
+    "actor": 1,
+    "commands": [
+      {
+        "play_id": 15000002,
+        "origin_tick": 1043,
+        "evolved": false,
+        "ack_tick": 1052,
+        "ack_ok": true
+      },
+      {
+        "play_id": 15000007,
+        "origin_tick": 1604,
+        "evolved": false,
+        "ack_tick": 1612,
+        "ack_ok": true
+      },
+      {
+        "play_id": 15000012,
+        "origin_tick": 1974,
+        "evolved": true,
+        "ack_tick": 1981,
+        "ack_ok": true
+      }
+    ],
+    "transitions": [
+      {
+        "tick": 0,
+        "progress": 0
+      },
+      {
+        "tick": 1073,
+        "progress": 1
+      },
+      {
+        "tick": 1634,
+        "progress": 2
+      },
+      {
+        "tick": 2004,
+        "progress": 0
+      }
+    ],
+    "evolved_entity": {
+      "tick": 2004,
+      "uid": 5000035,
+      "name": "Knight_EV1",
+      "data_id": 139000000,
+      "card_id": 13000000
+    }
+  }
+}

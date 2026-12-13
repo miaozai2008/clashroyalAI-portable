@@ -1,0 +1,346 @@
+{
+  "date": "2026-12-09",
+  "repository": "https://github.com/rajerthat1/ClashMaster",
+  "commit": "22dbca03d429b0e4ed04de213d2207b1108d171f",
+  "research_only": true,
+  "deployed": false,
+  "engine_sha256": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "profile_sha_equals_public_build": true,
+  "core_header_fingerprint_checks": [
+    {
+      "name": "kNativeReplayRunner",
+      "offset": "0xd9ae04",
+      "status": "match",
+      "expected": "ff8303d1fd7b08a9fc6f09a9fa670aa9",
+      "actual": "ff8303d1fd7b08a9fc6f09a9fa670aa9"
+    },
+    {
+      "name": "kReplayJsonSetter",
+      "offset": "0xda1f90",
+      "status": "match",
+      "expected": "fd7bbea9f44f01a9fd030091f40301aa",
+      "actual": "fd7bbea9f44f01a9fd030091f40301aa"
+    },
+    {
+      "name": "kGameAppPendingEventSetter",
+      "offset": "0x7c79d8",
+      "status": "match",
+      "expected": "ff0303d1fd7b08a9f85f09a9f6570aa9",
+      "actual": "ff0303d1fd7b08a9f85f09a9f6570aa9"
+    },
+    {
+      "name": "kReplayBattleControllerLifecycle",
+      "offset": "0xd9a2cc",
+      "status": "match",
+      "expected": "ff4304d1e86300fdfdfb0ca9fc6f00f9",
+      "actual": "ff4304d1e86300fdfdfb0ca9fc6f00f9"
+    },
+    {
+      "name": "kReplayBattleControllerFullUpdate",
+      "offset": "0xd9bba0",
+      "status": "match",
+      "expected": "ff8302d1eb2b046de923056dfd7b06a9",
+      "actual": "ff8302d1eb2b046de923056dfd7b06a9"
+    },
+    {
+      "name": "kReplayBattleControllerClock",
+      "offset": "0xd9c278",
+      "status": "match",
+      "expected": "08f0453948000034c0035fd6ff8303d1",
+      "actual": "08f0453948000034c0035fd6ff8303d1"
+    },
+    {
+      "name": "kReplayBattleControllerAlternateUpdate",
+      "offset": "0xd9cc24",
+      "status": "match",
+      "expected": "e80f1efcfdfb00a9f30f00f9fd230091",
+      "actual": "e80f1efcfdfb00a9f30f00f9fd230091"
+    },
+    {
+      "name": "kGameStateLoad",
+      "offset": "0x11d2dc4",
+      "status": "match",
+      "expected": "fd7bbca9f85f01a9f65702a9f44f03a9",
+      "actual": "fd7bbca9f85f01a9f65702a9f44f03a9"
+    },
+    {
+      "name": "kGameStateStep",
+      "offset": "0x11d3174",
+      "status": "match",
+      "expected": "fd7bbda9f50b00f9f44f02a9fd030091",
+      "actual": "fd7bbda9f50b00f9f44f02a9fd030091"
+    },
+    {
+      "name": "kGameAppTouch",
+      "offset": "0x156f790",
+      "status": "match",
+      "expected": "fd7bbca9f85f01a9f65702a9f44f03a9",
+      "actual": "fd7bbca9f85f01a9f65702a9f44f03a9"
+    },
+    {
+      "name": "kReplayManagerGetter",
+      "offset": "0xda0658",
+      "status": "match",
+      "expected": "e86e00b0000941f9c0035fd6002840f9",
+      "actual": "e86e00b0000941f9c0035fd6002840f9"
+    },
+    {
+      "name": "kLibgStringFromUtf8",
+      "offset": "0x153de30",
+      "status": "match",
+      "expected": "e0e5002f1f0400f9000000fdc4ffff17",
+      "actual": "e0e5002f1f0400f9000000fdc4ffff17"
+    },
+    {
+      "name": "kGameAppGetter",
+      "offset": "0x7c2808",
+      "status": "match",
+      "expected": "489c00b0009143f9c0035fd600a841bd",
+      "actual": "489c00b0009143f9c0035fd600a841bd"
+    },
+    {
+      "name": "kGameAppPauseGuard",
+      "offset": "0x7c99ac",
+      "status": "match",
+      "expected": "08c441b91f010071e0079f1ac0035fd6",
+      "actual": "08c441b91f010071e0079f1ac0035fd6"
+    },
+    {
+      "name": "kReplayClockGlobalPauseGuard",
+      "offset": "0xdcda40",
+      "status": "match",
+      "expected": "fd7bbfa9fd03009195dc1694000100b4",
+      "actual": "fd7bbfa9fd03009195dc1694000100b4"
+    },
+    {
+      "name": "kGameStateConstructor",
+      "offset": "0x11d1e68",
+      "status": "match",
+      "expected": "fd7bbaa9fb0b00f9fa6702a9f85f03a9",
+      "actual": "fd7bbaa9fb0b00f9fa6702a9f85f03a9"
+    },
+    {
+      "name": "kGameStateSetup",
+      "offset": "0x11d225c",
+      "status": "match",
+      "expected": "fd7bbda9f50b00f9f44f02a9fd030091",
+      "actual": "fd7bbda9f50b00f9f44f02a9fd030091"
+    },
+    {
+      "name": "kGameStateDestroy",
+      "offset": "0x11d2388",
+      "status": "match",
+      "expected": "fd7bbba9f90b00f9f85f02a9f65703a9",
+      "actual": "fd7bbba9f90b00f9f85f02a9f65703a9"
+    },
+    {
+      "name": "kGameStateBaseDestroy",
+      "offset": "0x9fe0b0",
+      "status": "match",
+      "expected": "fd7bbea9f44f01a9fd030091f30300aa",
+      "actual": "fd7bbea9f44f01a9fd030091f30300aa"
+    },
+    {
+      "name": "kGameStateTick",
+      "offset": "0x11d32f0",
+      "status": "match",
+      "expected": "006040b9c0035fd6fd7bbda9f65701a9",
+      "actual": "006040b9c0035fd6fd7bbda9f65701a9"
+    },
+    {
+      "name": "kGameStateDeserializeHeader",
+      "offset": "0x11d45c8",
+      "status": "match",
+      "expected": "fd7bbda9f65701a9f44f02a9fd030091",
+      "actual": "fd7bbda9f65701a9f44f02a9fd030091"
+    },
+    {
+      "name": "kGameStateDeserializeBody",
+      "offset": "0x11d4b14",
+      "status": "match",
+      "expected": "ff0302d1fd7b02a9fc6f03a9fa6704a9",
+      "actual": "ff0302d1fd7b02a9fc6f03a9fa6704a9"
+    },
+    {
+      "name": "kByteStreamResetRead",
+      "offset": "0x1397568",
+      "status": "match",
+      "expected": "1f1400b91f1000f91f1c00b9c0035fd6",
+      "actual": "1f1400b91f1000f91f1c00b9c0035fd6"
+    },
+    {
+      "name": "kByteStreamFlipRead",
+      "offset": "0x1397578",
+      "status": "match",
+      "expected": "08a442291f1000f91f1400b91f01096b",
+      "actual": "08a442291f1000f91f1400b91f01096b"
+    },
+    {
+      "name": "kByteStreamResetChecksum",
+      "offset": "0x1399518",
+      "status": "match",
+      "expected": "1f0c00b9c0035fd6fd7bbea9f44f01a9",
+      "actual": "1f0c00b9c0035fd6fd7bbea9f44f01a9"
+    },
+    {
+      "name": "kJsonParse",
+      "offset": "0x139f838",
+      "status": "match",
+      "expected": "800400b4080440b928040034fd7bbda9",
+      "actual": "800400b4080440b928040034fd7bbda9"
+    },
+    {
+      "name": "kStateSnapshot",
+      "offset": "0xbb3ac4",
+      "status": "match",
+      "expected": "fd7bbda9f50b00f9f44f02a9fd030091",
+      "actual": "fd7bbda9f50b00f9f44f02a9fd030091"
+    },
+    {
+      "name": "kStateSnapshotDelete",
+      "offset": "0x11ccee8",
+      "status": "match",
+      "expected": "fd7bbea9f30b00f9fd030091684600f0",
+      "actual": "fd7bbea9f30b00f9fd030091684600f0"
+    },
+    {
+      "name": "kCardSelectionBuild",
+      "offset": "0xf671a0",
+      "status": "match",
+      "expected": "a00000b4090040f942000012238940f9",
+      "actual": "a00000b4090040f942000012238940f9"
+    },
+    {
+      "name": "kLogicCommandQueueConstructor",
+      "offset": "0xe54328",
+      "status": "match",
+      "expected": "fd7bbea9f44f01a9fd03009100e4006f",
+      "actual": "fd7bbea9f44f01a9fd03009100e4006f"
+    },
+    {
+      "name": "kLogicCommandQueueDestroy",
+      "offset": "0xe5438c",
+      "status": "match",
+      "expected": "fd7bbda9f65701a9f44f02a9fd030091",
+      "actual": "fd7bbda9f65701a9f44f02a9fd030091"
+    },
+    {
+      "name": "kLogicCommandAppend",
+      "offset": "0xe5443c",
+      "status": "match",
+      "expected": "280040f9e80500b4fd7bbea9f44f01a9",
+      "actual": "280040f9e80500b4fd7bbea9f44f01a9"
+    },
+    {
+      "name": "kLogicDataByGlobalId",
+      "offset": "0xefe42c",
+      "status": "match",
+      "expected": "fd7bbea9f44f01a9fd030091f40300aa",
+      "actual": "fd7bbea9f44f01a9fd030091f40300aa"
+    },
+    {
+      "name": "kGameStateNew",
+      "offset": "0x198db50",
+      "status": "match",
+      "expected": "700800f0117a45f910c22b9120021fd6",
+      "actual": "700800f0117a45f910c22b9120021fd6"
+    },
+    {
+      "name": "kGameStateDelete",
+      "offset": "0x198db60",
+      "status": "match",
+      "expected": "700800f0117e45f910e22b9120021fd6",
+      "actual": "700800f0117e45f910e22b9120021fd6"
+    },
+    {
+      "name": "kGameStateContextA",
+      "offset": "0x878c00",
+      "status": "match",
+      "expected": "fd7bbea9f30b00f9fd030091539700b0",
+      "actual": "fd7bbea9f30b00f9fd030091539700b0"
+    },
+    {
+      "name": "kGameStateContextB",
+      "offset": "0xff253c",
+      "status": "match",
+      "expected": "8055009000601591c0035fd6e00301aa",
+      "actual": "8055009000601591c0035fd6e00301aa"
+    },
+    {
+      "name": "kLogicDataTypeGetter",
+      "offset": "0xeeee10",
+      "status": "match",
+      "expected": "000840f9cb150014e0031faac0035fd6",
+      "actual": "000840f9cb150014e0031faac0035fd6"
+    },
+    {
+      "name": "kProjectileKindGetter",
+      "offset": "0x108530c",
+      "status": "match",
+      "expected": "80008052c0035fd6ffc302d1fd7b05a9",
+      "actual": "80008052c0035fd6ffc302d1fd7b05a9"
+    },
+    {
+      "name": "kHitpointsComponentAccessor",
+      "offset": "0x108b474",
+      "status": "match",
+      "expected": "09c04039e80300aae0031faac9001036",
+      "actual": "09c04039e80300aae0031faac9001036"
+    },
+    {
+      "name": "kJsonMemberFind",
+      "offset": "0xe38d60",
+      "status": "match",
+      "expected": "fd7bbba9f90b00f9f85f02a9f65703a9",
+      "actual": "fd7bbba9f90b00f9f85f02a9f65703a9"
+    },
+    {
+      "name": "kLogicCommandParse",
+      "offset": "0xe553e4",
+      "status": "match",
+      "expected": "fd7bbda9f50b00f9f44f02a9fd030091",
+      "actual": "fd7bbda9f50b00f9f44f02a9fd030091"
+    },
+    {
+      "name": "kLocationTileMapEnsure",
+      "offset": "0x8ae750",
+      "status": "match",
+      "expected": "fd7bbda9f65701a9f44f02a9fd030091",
+      "actual": "fd7bbda9f65701a9f44f02a9fd030091"
+    },
+    {
+      "name": "kLocationTileMapLookup",
+      "offset": "0xf2edec",
+      "status": "match",
+      "expected": "fd7bbea9f44f01a9fd030091f30300aa",
+      "actual": "fd7bbea9f44f01a9fd030091f30300aa"
+    },
+    {
+      "name": "kBuffAssetClassNameGetter",
+      "offset": "0xebf530",
+      "status": "match",
+      "expected": "80a1ffb000243991c0035fd600a440f9",
+      "actual": "80a1ffb000243991c0035fd600a440f9"
+    }
+  ],
+  "unresolved_core_anchors": [],
+  "limitations": [
+    "Static core fingerprints do not verify all rich-telemetry layouts or a working online client.",
+    "live_tick_mailbox.inc lacks host bindings in current tree, as documented in openwiki.",
+    "live-play acknowledges local queue append; a working stock online ClientInput submission and end-to-end ACK path is not established.",
+    "No APK installed, external probe run, emulator UI operated, or opponent private state read."
+  ],
+  "rich_hooks_enabled_for_target_16_635_1": false,
+  "rich_hooks_disabled_domains": [
+    "combat",
+    "phase/timing",
+    "special movement",
+    "action movement",
+    "character state",
+    "visibility transitions",
+    "remaining runtime",
+    "tower troop runtime"
+  ],
+  "replacement_verdict": "Not a complete drop-in or feature-superset replacement of the validated online deployment.",
+  "recommended_first_step": "Port public entity snapshots (Buff, visibility, shield and observed forms) into the current read-only reader; retain RoyaleBot actuation and settlement."
+}

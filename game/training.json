@@ -1,0 +1,18 @@
+{
+  "schema": "localplay/1",
+  "apk": "dc6b4e7b9829dce78f5f4b157edf7f48235e8b8a72cb489fb9a83320915b568c",
+  "library": "b5e02a0b68b8e2cfe2ab9f3796f485c2b78bcb944839ac26fd3115da70711b2a",
+  "engine": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "registry": "4e0677407259c689a31226a38b58f7d190e6c778ec1dd42039143a67967c595b",
+  "certificate": "149602b4ad5e17912630235d7cf8f44215fdd2b2399b8981abf95df51a72c8a1",
+  "upstream": "52bbc41d66a44e3e64cfeb1b9793c7f31f5c2a09e4909b74809afef7a0eeccf5",
+  "original_apk": "528e99e3f9e006d07e0ea442579a3712cd0e5c33f9811275bf8afe3d3fa352ac",
+  "launcher_from": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+  "unchanged_from_stock": 11714,
+  "removed_from_control": [
+    "classes2.dex"
+  ],
+  "runtime_validated": true,
+  "validation": "User reported test passed on MuMu. No Play Review DEX.",
+  "launcher_sha256": "6a264c005da9cfaf68715dfd2283645a5482c233b6ddbc1e3c382904515498d0"
+}

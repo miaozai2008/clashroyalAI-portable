@@ -1,0 +1,31 @@
+{
+  "schema": "firstlight-diagnostic-evidence/1",
+  "date": "2026-12-08",
+  "status": "investigation_paused_by_user_no_live_strategy_change",
+  "recording_total": {
+    "decisions": 1718,
+    "decoded_wait_actions": 1672,
+    "decoded_card_actions": 46,
+    "submitted": 45,
+    "native_success_ack": 45
+  },
+  "last_complete_segment_replay": {
+    "decisions": 530,
+    "exact_action_matches": 530,
+    "full_elixir_wait_decisions": 139,
+    "all_these_have_four_legal_candidates": true,
+    "raw_wait_probability_range": [0.5088239312171936, 0.9544930458068848],
+    "sampled_decoding": false
+  },
+  "pressure_example": {
+    "tick": 2934,
+    "own_elixir": 10,
+    "legal_hand_slots": [0, 1, 2, 3],
+    "wait_probability": 0.9138011932373047,
+    "act_probability": 0.0861988514661789,
+    "nearest_enemy_to_live_side_tower_tiles_approx": 1.52
+  },
+  "conclusion": "WAIT is the immediate decoded policy choice in these cases, not an empty legal candidate set or native rejection",
+  "not_established": ["why WAIT receives high scores", "all model input semantics match training", "sampling improves actual gameplay"],
+  "data_handling": "Only aggregate diagnostic facts are bundled. Original recordings and one-off scripts remain local and are excluded from export."
+}

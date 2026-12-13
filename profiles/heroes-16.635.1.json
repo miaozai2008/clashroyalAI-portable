@@ -1,0 +1,408 @@
+{
+  "schema": "firstlight-hero-registry/1",
+  "release": "16.635.1",
+  "cards": [
+    {
+      "card_id": 203000023,
+      "base_card_id": 26000023,
+      "form_spell": "IceWizard_hero",
+      "name": "IceWizard",
+      "label": "英雄冰法",
+      "ability_id": "IceWizardHero_ability",
+      "source": "IceWizardHero",
+      "characters": {
+        "IceWizardHero": 1741956296
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 26000065,
+      "name": "MightyMiner",
+      "label": "威猛矿工",
+      "ability_id": "MightyMinerLaneSwitch",
+      "source": "MightyMiner",
+      "characters": {
+        "MightyMiner": 34000077
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 26000072,
+      "name": "ArcherQueen",
+      "label": "弓箭女皇",
+      "ability_id": "ArcherQueenRapid",
+      "source": "ArcherQueen",
+      "characters": {
+        "ArcherQueen": 34000093
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 26000074,
+      "name": "GoldenKnight",
+      "label": "黄金圣骑",
+      "ability_id": "GoldenKnightChain",
+      "source": "GoldenKnight",
+      "characters": {
+        "GoldenKnight": 34000092
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 26000077,
+      "name": "Monk",
+      "label": "武僧",
+      "ability_id": "Deflect",
+      "source": "Monk",
+      "characters": {
+        "Monk": 34000098
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 26000093,
+      "name": "LittlePrince",
+      "label": "小王子",
+      "ability_id": "ChampGuardianAbility",
+      "source": "LittlePrince",
+      "characters": {
+        "LittlePrince": 2349794045,
+        "ChampionGuard": 996533940
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 203000000,
+      "base_card_id": 26000000,
+      "form_spell": "Knight_hero",
+      "name": "Knight",
+      "label": "英雄骑士",
+      "ability_id": "Knight_hero_Ability",
+      "source": "KnightHero",
+      "characters": {
+        "KnightHero": 3857463105
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 203000003,
+      "base_card_id": 26000003,
+      "form_spell": "Giant_hero",
+      "name": "Giant",
+      "label": "英雄巨人",
+      "ability_id": "GiantHero_Ability",
+      "source": "GiantHero",
+      "characters": {
+        "GiantHero": 483711865
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000006,
+      "base_card_id": 26000006,
+      "form_spell": "Balloon_hero",
+      "name": "Balloon",
+      "label": "英雄气球兵",
+      "ability_id": "BalloonHero_Ability",
+      "source": "BalloonHero",
+      "characters": {
+        "BalloonHero": 3102473011
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000011,
+      "base_card_id": 26000011,
+      "form_spell": "Valkyrie_hero",
+      "name": "Valkyrie",
+      "label": "英雄瓦基丽",
+      "ability_id": "ValkyrieHero_Ability",
+      "source": "ValkyrieHero",
+      "characters": {
+        "ValkyrieHero": 2057776225
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000014,
+      "base_card_id": 26000014,
+      "form_spell": "Musketeer_hero",
+      "name": "Musketeer",
+      "label": "英雄火枪手",
+      "ability_id": "Musketeer_hero_Ability",
+      "source": "MusketeerHero",
+      "characters": {
+        "MusketeerHero": 130283371
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000018,
+      "base_card_id": 26000018,
+      "form_spell": "MiniPekka_hero",
+      "name": "MiniPekka",
+      "label": "英雄迷你皮卡",
+      "ability_id": "MiniPekkHeroAbility",
+      "source": "MiniPekkaHero",
+      "characters": {
+        "MiniPekkaHero": 3126564425
+      },
+      "max_charges": 1,
+      "validated": true
+    },
+    {
+      "card_id": 203000034,
+      "base_card_id": 26000034,
+      "form_spell": "Bowler_hero",
+      "name": "Bowler",
+      "label": "英雄巨石投手",
+      "ability_id": "BowlerHeroAbility",
+      "source": "BowlerHero",
+      "characters": {
+        "BowlerHero": 744940923
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000038,
+      "base_card_id": 26000038,
+      "form_spell": "IceGolemite_hero",
+      "name": "IceGolemite",
+      "label": "英雄戈仑冰人",
+      "ability_id": "IceGolemiteHero_Ability",
+      "source": "IceGolemiteHero",
+      "characters": {
+        "IceGolemiteHero": 2979504115
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000039,
+      "base_card_id": 26000039,
+      "form_spell": "MegaMinion_hero",
+      "name": "MegaMinion",
+      "label": "英雄重甲亡灵",
+      "ability_id": "MegaMinion_Teleport_Ability",
+      "source": "MegaMinionHero",
+      "characters": {
+        "MegaMinionHero": 2124818796
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000042,
+      "base_card_id": 26000042,
+      "form_spell": "ElectroWizard_hero",
+      "name": "ElectroWizard",
+      "label": "英雄电法",
+      "ability_id": "ElectroWizardHero_Ability",
+      "source": "ElectroWizardHero",
+      "characters": {
+        "ElectroWizardHero": 2014338823
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000062,
+      "base_card_id": 26000062,
+      "form_spell": "EliteArcher_hero",
+      "name": "EliteArcher",
+      "label": "英雄神箭游侠",
+      "ability_id": "EliteArcherHero_Ability",
+      "source": "EliteArcherHero",
+      "characters": {
+        "EliteArcherHero": 2621712316
+      },
+      "max_charges": 1,
+      "validated": false
+    },
+    {
+      "card_id": 203000017,
+      "name": "Wizard",
+      "label": "英雄法师",
+      "ability_id": "WizardHeroAbility",
+      "source": "WizardHero",
+      "characters": {
+        "WizardHero": 2741075011,
+        "WizardHero_air": 964110016
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 26000017,
+      "form_spell": "Wizard_hero",
+      "source_variants": [
+        "WizardHero_air"
+      ]
+    },
+    {
+      "card_id": 203000027,
+      "name": "DarkPrince",
+      "label": "英雄黑暗王子",
+      "ability_id": "DarkPrinceHero_Ability",
+      "source": "DarkPrinceHero",
+      "characters": {
+        "DarkPrinceHero": 4038962785,
+        "DarkPrinceHero_Walking": 729590885
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 26000027,
+      "form_spell": "DarkPrince_hero",
+      "source_variants": [
+        "DarkPrinceHero_Walking"
+      ]
+    },
+    {
+      "card_id": 203000076,
+      "name": "Berserker",
+      "label": "英雄狂战士",
+      "ability_id": "BerserkerHeroAbility",
+      "source": "BerserkerHero",
+      "characters": {
+        "BerserkerHero": 1222493517,
+        "BerserkerHero_BearForm": 3427624018
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 26000102,
+      "form_spell": "Berserker_hero",
+      "source_variants": [
+        "BerserkerHero_BearForm"
+      ]
+    },
+    {
+      "card_id": 203000002,
+      "name": "Goblins",
+      "label": "英雄哥布林",
+      "ability_id": "GoblinHero_Ability",
+      "source": "GoblinHero_Flag_Building",
+      "characters": {
+        "GoblinHero_Flag_Building": 3434485527,
+        "GoblinHero": 522702339,
+        "Goblin_dummy": 1215270468
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 26000002,
+      "form_spell": "Goblins_hero",
+      "deployments": [
+        [
+          "GoblinHero",
+          34
+        ]
+      ]
+    },
+    {
+      "card_id": 203000088,
+      "name": "Tombstone",
+      "label": "英雄墓碑",
+      "ability_id": "Tombstone_hero_Ability",
+      "source": "TombstoneHero_Monster_Passive",
+      "characters": {
+        "TombstoneHero_Monster_Passive": 2709822912,
+        "TombstoneHero": 3368983219,
+        "TombstoneHero_Monster_Active": 990069281
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 27000009,
+      "form_spell": "Tombstone_hero",
+      "deployments": [
+        [
+          "TombstoneHero",
+          35
+        ],
+        [
+          "TombstoneHero_Monster_Passive",
+          34
+        ]
+      ],
+      "transformed_successor": "TombstoneHero_Monster_Active"
+    },
+    {
+      "card_id": 203000107,
+      "name": "BarbLog",
+      "label": "英雄野蛮人滚筒",
+      "ability_id": "BarbLogHeroAbility",
+      "source": "BarbLogBarbarianHero",
+      "characters": {
+        "BarbLogBarbarianHero": 1949692961,
+        "BarbLogHeroProjectile": 656976220
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false,
+      "base_card_id": 28000015,
+      "form_spell": "BarbLog_hero",
+      "deployments": [
+        [
+          "BarbLogHeroProjectile",
+          10
+        ],
+        [
+          "BarbLogBarbarianHero",
+          34
+        ]
+      ]
+    },
+    {
+      "card_id": 26000069,
+      "name": "SkeletonKing",
+      "label": "骷髅帝王",
+      "ability_id": "SkeletonKing",
+      "source": "SkeletonKing",
+      "characters": {
+        "SkeletonKing": 34000086
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false
+    },
+    {
+      "card_id": 26000103,
+      "name": "BossBandit",
+      "label": "首领刺客",
+      "ability_id": "BossBandit_ability",
+      "source": "BossBandit",
+      "characters": {
+        "BossBandit": 2145947791
+      },
+      "max_charges": 2,
+      "require_membership": true,
+      "validated": false
+    },
+    {
+      "card_id": 26000099,
+      "name": "Goblinstein",
+      "label": "哥布林斯坦",
+      "ability_id": "goblinstein_ability",
+      "source": "goblinstein_doctor",
+      "characters": {
+        "goblinstein_doctor": 4047250230
+      },
+      "max_charges": 1,
+      "require_membership": true,
+      "validated": false
+    }
+  ]
+}

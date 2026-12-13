@@ -1,0 +1,88 @@
+{
+  "schema": "firstlight-mighty-miner-validation/1",
+  "date": "2026-12-09",
+  "version": "16.635.1",
+  "environment": "MuMu Android12 x86_64 / ARM64 translation / root / no Play Store",
+  "card_id": 26000065,
+  "source_data_id": 34000077,
+  "ability_id": "MightyMinerLaneSwitch",
+  "registry_sha256": "af13ca639c6494d7a2aecf591230c2017076bb3114626dc61b63eb7c4b91f1ff",
+  "prepared_apk_sha256": "cad7db8dbe26e1750ab53fbbb3dbdec9a7c68df7aea1992cda7a5c560162558f",
+  "native_library_sha256": "12edef23627217c915dd7d0d05d4d0d0b3caebb7ccb56f9fb46d543c813090fa",
+  "reader_binary_sha256": "048e2388ff65e05428ef4398cd4f6dc83d9feb8497e61e69ca721cf5629c27db",
+  "tests_passed": 178,
+  "native_parser_checks": "5 cards x 100000 malformed-input canaries and truncation checks passed",
+  "manual_readonly": {
+    "frames": 127,
+    "bomb_frames": 4,
+    "errors": []
+  },
+  "controlled_model_replay": {
+    "frames": 158,
+    "bomb_frames": 4,
+    "errors": []
+  },
+  "controlled": {
+    "run_directory": "hero-single-skill-20261209-173633",
+    "owner": 1,
+    "actions": {
+      "sent": 2,
+      "accepted": 2,
+      "hand_confirmed": 1,
+      "ability_confirmed": 1
+    },
+    "dropped": {},
+    "deployment_confirmed": true,
+    "ability_confirmed": true,
+    "native_deploy_tick": 611,
+    "ability_request_tick": 664,
+    "native_ability_tick": 671,
+    "actual_ability_cost": 1,
+    "charge_before": 1,
+    "charge_after": 0,
+    "charge_change_tick": 694,
+    "native_state_after": 6,
+    "same_source_uid_before_after": true,
+    "source_first_position": [
+      14500,
+      29499
+    ],
+    "source_last_position": [
+      2395,
+      24237
+    ],
+    "post_confirm_observation_seconds": 5.0,
+    "user_observed_switch_and_explosion": true,
+    "reader_errors": []
+  },
+  "bomb": {
+    "data_id": 35000018,
+    "data_type": 35,
+    "kind": "building",
+    "raw_card_id": 26000065,
+    "first_tick": 704,
+    "last_tick": 719,
+    "observed_frames": 4,
+    "position": [
+      15119,
+      27250
+    ],
+    "raw_hp": -1,
+    "raw_max_hp": -1,
+    "model_hitpoints": null,
+    "model_max_hitpoints": null,
+    "model_card_id": null,
+    "model_ability_source": false,
+    "absent_in_later_frames": true
+  },
+  "default_model_or_sampling_changed": false,
+  "wait_issue_fixed": false,
+  "unverified": [
+    "actual owner=0 match",
+    "same-match death and redeploy",
+    "long runs, special modes and all status effects",
+    "detailed attack ramp state",
+    "fresh native regressions of prior four cards on latest APK",
+    "other versions or ABI"
+  ]
+}

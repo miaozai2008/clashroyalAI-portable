@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-10",
+  "build": "nulls-16.635.1",
+  "checkpoint_sha256": "eb93bd3b44cefc18a059682aff80e82b435087bab05e46120e83e60eed90fef5",
+  "manual_training": {
+    "run": "ice-wizard-hero-manual-20261210",
+    "actor": 1,
+    "frames": 507,
+    "hero_loadout": [
+      {
+        "deck_slot": 2,
+        "base_card_id": 26000023,
+        "card_id": 203000023,
+        "spell": "IceWizard_hero"
+      }
+    ],
+    "first_phases": {
+      "ready:1": {
+        "source_entity": 5000011,
+        "charges": 1,
+        "phase": "ready",
+        "native_status": 2,
+        "elixir_cost": 2,
+        "tick": 372
+      },
+      "active:0": {
+        "source_entity": 5000011,
+        "charges": 0,
+        "phase": "active",
+        "native_status": 7,
+        "elixir_cost": 2,
+        "tick": 407
+      },
+      "exhausted:0": {
+        "source_entity": 5000029,
+        "charges": 0,
+        "phase": "exhausted",
+        "native_status": 6,
+        "elixir_cost": 2,
+        "tick": 1132
+      }
+    },
+    "checkpoint_input_counts": {
+      "valid_model_steps": 507,
+      "skill_legal": 55,
+      "IceWizardHero": 230,
+      "IceWizardHero_IceCube": 41,
+      "IceWizardHero_FreezeAeo": 39
+    }
+  },
+  "reader_sha256": "c1cb0454e2290d55927f7d902a4ac00dbd32ac7f9aeecf79b091edd6a27e5762",
+  "apk_sha256": "ccfda889b042098f0a1ee9f0eb6936225c8cc9ba7cdd38a8addda95e527f2d15",
+  "controlled_training": {
+    "run": "hero-single-skill-20261210-184217",
+    "actor": 1,
+    "acks": [
+      {
+        "command": "play_result",
+        "confirmed": true,
+        "ack_tick": 12,
+        "card_id": 26000023
+      },
+      {
+        "command": "ability_result",
+        "confirmed": true,
+        "ack_tick": 65,
+        "card_id": 203000023
+      }
+    ],
+    "first_phases": {
+      "ready:1": {
+        "source_entity": 5000006,
+        "charges": 1,
+        "phase": "ready",
+        "native_status": 2,
+        "elixir_cost": 2,
+        "tick": 61
+      },
+      "active:0": {
+        "source_entity": 5000006,
+        "charges": 0,
+        "phase": "active",
+        "native_status": 7,
+        "elixir_cost": 2,
+        "tick": 93
+      },
+      "exhausted:0": {
+        "source_entity": 5000006,
+        "charges": 0,
+        "phase": "exhausted",
+        "native_status": 6,
+        "elixir_cost": 2,
+        "tick": 318
+      }
+    },
+    "first_objects": {
+      "IceWizardHero": {
+        "tick": 61,
+        "uid": 5000006,
+        "data_id": 1741956296
+      },
+      "IceWizardHero_IceCube": {
+        "tick": 323,
+        "uid": 5000010,
+        "data_id": 3860652037
+      },
+      "IceWizardHero_FreezeAeo": {
+        "tick": 323,
+        "uid": 3000002,
+        "data_id": 1982660862
+      }
+    },
+    "execution": {
+      "sent": 2,
+      "accepted": 2,
+      "hand_confirmed": 1,
+      "hero_form_confirmed": 1,
+      "ability_confirmed": 1
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema": "player-view-gate/1",
+  "date": "2026-12-13",
+  "run": "observe-20261213-015206",
+  "reader_sha256": "85ee29731857cccb0af75493464f7b24aeb1be74d0795084a94e9f971fc82d34",
+  "events_sha256": "1f2332d75b28d3be95acda618560b7cac8324bd983523dd25799ac094cbe1618",
+  "towers_sha256": "e23e2c2269bfd35654e5bc13c7c696999209d292d7cc4fac54ea322f0300ce30",
+  "test": "read-only observer",
+  "user_confirmed_only_training_started": true,
+  "before_player_match": {
+    "reasons": {
+      "mode": 4,
+      "no_local_seat": 1
+    },
+    "active_samples": 0,
+    "model_decisions": 0
+  },
+  "player_match": {
+    "first_tick": 2,
+    "frames": 239,
+    "decisions": 222,
+    "end_reason": "game_over",
+    "terminal": {
+      "tick": 1203,
+      "winner": 1,
+      "world_result_raw": 1
+    }
+  }
+}

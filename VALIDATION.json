@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-13",
+  "status": "independent_channel_only",
+  "protocol": "localplay/1",
+  "prepared_apk": "game/training.apk",
+  "prepared_apk_sha256": "dc6b4e7b9829dce78f5f4b157edf7f48235e8b8a72cb489fb9a83320915b568c",
+  "native_library_sha256": "b5e02a0b68b8e2cfe2ab9f3796f485c2b78bcb944839ac26fd3115da70711b2a",
+  "reader_sha256": "85ee29731857cccb0af75493464f7b24aeb1be74d0795084a94e9f971fc82d34",
+  "checkpoint_sha256": "eb93bd3b44cefc18a059682aff80e82b435087bab05e46120e83e60eed90fef5",
+  "tests_passed": 430,
+  "tests_skipped": 0,
+  "scope": "Offline release verification. The installed game was not changed.",
+  "native_rebuild": "ARM64 output matches the embedded library byte for byte by SHA-256.",
+  "export_validation": "Minimal ZIP extracted to a fresh directory. Isolated model, release and observation checks passed.",
+  "device_check": "User confirmed no-review build passed testing. Detailed per-action evidence predates this change.",
+  "training_evidence": "docs/evidence/independent-training.json",
+  "player_view_gate_20261213": {
+    "reader_sha256": "85ee29731857cccb0af75493464f7b24aeb1be74d0795084a94e9f971fc82d34",
+    "runtime_validation_evidence": "docs/evidence/player-view-gate.json",
+    "pytest_passed": 427
+  },
+  "same_card_hero_controller_handoff": {
+    "date": "2026-12-12",
+    "status": "shipped_read_only_live_and_offline_replay",
+    "reader_sha256": "ed02386a1ba8d582336973bb650518e0c7dbd54ff8f47b33f7611dc582d22b99",
+    "runtime_validated": true,
+    "ndk_rebuild_identical": true,
+    "manual_training": {
+      "card_id": 203000000,
+      "owner": 1,
+      "full_frames": 578,
+      "full_state_errors": 0,
+      "decisions_replayed_exactly_without_royalebot": 561,
+      "two_live_frames": 139,
+      "handoff_ticks": [
+        717,
+        1297,
+        2728
+      ],
+      "manual_skill": {
+        "previous_uid": 5000011,
+        "current_uid": 5000024,
+        "ready_tick": 717,
+        "spent_tick": 777,
+        "charges": [
+          1,
+          0
+        ]
+      },
+      "terminal_tick": 2898
+    },
+    "mid_match_reader_only": {
+      "full_frames": 248,
+      "full_state_errors": 0,
+      "two_live_frames": 65,
+      "newest_died_first_tick": 1713,
+      "old_only_frames_without_skill": 54,
+      "old_gone_tick": 1983,
+      "model_frames": 0,
+      "reason": "joined after tower loss"
+    },
+    "offline_only": [
+      "three simultaneous sources across 26 cards and two seats",
+      "queued and in-flight skill handoff"
+    ],
+    "automatic_actions_sent_in_live_tests": 0,
+    "pytest_passed": 340
+  },
+  "hero_barrel_replay": {
+    "sent": 6,
+    "confirmed": 6,
+    "hero_form_confirmed_tick": 1124,
+    "last_tick": 1164,
+    "decisions": 191
+  },
+  "historical_baseline": "docs/history/validation-before-localplay.json",
+  "unverified": [
+    "Per-card independent skill execution beyond Ice Wizard",
+    "Other game versions, emulators and ARM64 hardware"
+  ]
+}

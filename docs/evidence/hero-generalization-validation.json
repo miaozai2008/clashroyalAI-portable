@@ -1,0 +1,135 @@
+{
+  "schema": "firstlight-hero-generalization-validation/1",
+  "date": "2026-12-09",
+  "version": "16.635.1",
+  "environment": "MuMu Android12 x86_64 / ARM64 translation / root / no Play Store",
+  "tests_passed": 163,
+  "default_policy_changed": false,
+  "new_tools_installed": false,
+  "native_protocol_checks": {
+    "cards": 4,
+    "malformed_inputs_per_card": 100000,
+    "truncated_inputs": "passed"
+  },
+  "manual_readonly": {
+    "ArcherQueen": {
+      "frames": 187,
+      "skill_samples": 153,
+      "ready_samples": 30,
+      "exhausted_samples": 123,
+      "remaining_cooldown_ms_observed": [
+        0
+      ],
+      "errors": [],
+      "model_conversion_frames": 187,
+      "model_conversion_errors": [],
+      "legal_skill_frames": 30
+    }
+  },
+  "controlled_tests": [
+    {
+      "card_id": 26000072,
+      "name": "ArcherQueen",
+      "run_directory": "hero-single-skill-20261209-165723",
+      "owner": 1,
+      "deployment_confirmed": true,
+      "ability_confirmed": true,
+      "actions": {
+        "sent": 2,
+        "accepted": 2,
+        "hand_confirmed": 1,
+        "ability_confirmed": 1
+      },
+      "dropped": {},
+      "native_deploy_tick": 7,
+      "ability_request_tick": 77,
+      "native_ability_tick": 84,
+      "actual_ability_cost": 1,
+      "charge_before": 1,
+      "charge_after": 0,
+      "charge_change_tick": 113,
+      "native_state_after": 6,
+      "phase_after": "exhausted",
+      "same_source_controller_and_battle": true,
+      "user_observed_effect": true
+    },
+    {
+      "card_id": 26000074,
+      "name": "GoldenKnight",
+      "run_directory": "hero-single-skill-20261209-170854",
+      "owner": 1,
+      "deployment_confirmed": true,
+      "ability_confirmed": true,
+      "actions": {
+        "sent": 2,
+        "accepted": 2,
+        "hand_confirmed": 1,
+        "ability_confirmed": 1
+      },
+      "dropped": {},
+      "native_deploy_tick": 15,
+      "ability_request_tick": 55,
+      "native_ability_tick": 56,
+      "actual_ability_cost": 1,
+      "charge_before": 1,
+      "charge_after": 0,
+      "charge_change_tick": 81,
+      "native_state_after": 7,
+      "phase_after": "active",
+      "same_source_controller_and_battle": true,
+      "user_observed_effect": true
+    },
+    {
+      "card_id": 26000077,
+      "name": "Monk",
+      "run_directory": "hero-single-skill-20261209-170641",
+      "owner": 1,
+      "deployment_confirmed": true,
+      "ability_confirmed": true,
+      "actions": {
+        "sent": 2,
+        "accepted": 2,
+        "hand_confirmed": 1,
+        "ability_confirmed": 1
+      },
+      "dropped": {},
+      "native_deploy_tick": 16,
+      "ability_request_tick": 67,
+      "native_ability_tick": 77,
+      "actual_ability_cost": 1,
+      "charge_before": 1,
+      "charge_after": 0,
+      "charge_change_tick": 102,
+      "native_state_after": 6,
+      "phase_after": "exhausted",
+      "same_source_controller_and_battle": true,
+      "user_observed_effect": true
+    }
+  ],
+  "unverified": [
+    "full default-policy hero battles",
+    "actual owner=0 match",
+    "same-match death/redeploy",
+    "long runs and all status effects",
+    "other game versions or ABI",
+    "other champions, hero forms and evolutions"
+  ],
+  "extension_build": "champion-ability-2",
+  "registry_sha256": "42b6f8efd243c0e1d0b609057e0c72411b56a70ce05acb3c9f4b9efc49f45fd0",
+  "prepared_apk_sha256": "3c95641fc309e9ccd40d6450d9e560244d1b126a1da4c6f317909ba5de303420",
+  "native_library_sha256": "d006f47b72382e07f937edbab96aacb86ac599aaac9acb6b080a200ede412fff",
+  "reader_binary_sha256": "ad0eee0c3a8b5a3c9e2f744a7ce15ed4cc85231c02294f1b7f1e2f05f7ea5b35",
+  "golden_state7_fix": {
+    "initial_live_summary_confirmed": false,
+    "raw_transition": [
+      1,
+      0
+    ],
+    "native_state_after": 7,
+    "offline_replay_confirmed": true,
+    "subsequent_live_confirmed": true,
+    "first_attempt_no_deployment": "hero in hand but elixir max 3.1168 < 4 before battle ended; not a rejected action"
+  },
+  "little_prince_regression": "previous native controlled baseline retained; generic registry/model/execution/both-owner coordinator/parser tests passed; no fresh LP match with this APK",
+  "model_inference_and_skill_candidates": "all four cards, both owners; real unchanged Everlight inference and exact per-ability vocabulary/cost candidate checks passed"
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "independent-training/1",
+  "library_sha256": "b5e02a0b68b8e2cfe2ab9f3796f485c2b78bcb944839ac26fd3115da70711b2a",
+  "engine_sha256": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "runs": [
+    {
+      "run": "independent-20261212-190848",
+      "apk": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+      "events_sha256": "5cf31375f0ccc1c92dc9c2c6b9a7ab3091251671480c88819296dc58aa58422e",
+      "reader_sha256": "9b610b4485b9e1c8e13f7dc34546453101f63f4af13950903fc98f736df7a45b",
+      "mode": "validate",
+      "limit": 0,
+      "frames": 244,
+      "decisions": 227,
+      "outcome": "game_over",
+      "terminal": {
+        "tick": 1228,
+        "winner": 1,
+        "world_result_raw": 1
+      },
+      "pending": false,
+      "validation": {
+        "results": {
+          "checked": 53,
+          "insufficient_elixir": 1
+        },
+        "cards": [
+          26000023,
+          26000041,
+          26000053,
+          26000054,
+          26000056,
+          27000002,
+          28000000,
+          28000015
+        ],
+        "skills": [
+          203000023
+        ],
+        "max_tick_lag": 4,
+        "submitted": 0
+      }
+    },
+    {
+      "run": "independent-20261212-191055",
+      "apk": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+      "events_sha256": "aca372bb9ad7c6819eea8b59ca8465385746d8c35a5ee5a0c0cc68faa8d19b57",
+      "reader_sha256": "dd537ff5f357a8704bcf6fd5b7a1b813b0c75c3c5b9f2a91ff481b0c643c9eec",
+      "mode": "execute",
+      "limit": 1,
+      "frames": 46,
+      "decisions": 24,
+      "outcome": "action_limit",
+      "terminal": null,
+      "pending": false,
+      "placement": {
+        "card": 27000002,
+        "world_request": [
+          15500,
+          19500
+        ],
+        "observed": [
+          15500,
+          19500
+        ],
+        "frame_tick": 206,
+        "ack_tick": 207,
+        "confirmed_tick": 231,
+        "evolution_progress": [
+          0,
+          1
+        ]
+      },
+      "attempts": 1,
+      "receipts": {
+        "submitted": 1
+      },
+      "confirmed_by_card": {
+        "27000002": 1
+      },
+      "rotations": 1,
+      "actions": {
+        "sent": 1,
+        "accepted": 1,
+        "hand_confirmed": 1,
+        "evolution_charge_confirmed": 1
+      },
+      "clock_recoveries": 0,
+      "skills": []
+    },
+    {
+      "run": "independent-20261212-191300",
+      "apk": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+      "events_sha256": "309506fec5a473bf7b056c4d49e93846cb545e23996e46a134f2b47428cf88a7",
+      "reader_sha256": "d6f7a3af54023074fdebbbc095467ab39ccbb6ec801dcccca10a614c8cf7a3d1",
+      "mode": "execute",
+      "limit": 0,
+      "frames": 133,
+      "decisions": 98,
+      "outcome": "battle_changed",
+      "terminal": null,
+      "pending": true,
+      "attempts": 4,
+      "receipts": {
+        "submitted": 4
+      },
+      "confirmed_by_card": {
+        "27000002": 1,
+        "26000053": 1,
+        "26000023": 1
+      },
+      "rotations": 3,
+      "actions": {
+        "sent": 4,
+        "accepted": 4,
+        "hand_confirmed": 3,
+        "evolution_charge_confirmed": 1,
+        "hero_form_confirmed": 1
+      },
+      "clock_recoveries": 0,
+      "skills": []
+    },
+    {
+      "run": "independent-20261213-013520",
+      "apk": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+      "events_sha256": "34ac4bac6b1f86e96986c3d71e69f52d0c89126aa5904217547ca2175d8a1c70",
+      "reader_sha256": "7b3f49a2b13dae14b08dea60f35585d8c6c15c39795a8d91996d4440428f754b",
+      "mode": "execute",
+      "limit": 0,
+      "frames": 183,
+      "decisions": 149,
+      "outcome": "game_over",
+      "terminal": {
+        "tick": 916,
+        "winner": 1,
+        "world_result_raw": 1
+      },
+      "pending": false,
+      "attempts": 4,
+      "receipts": {
+        "submitted": 4
+      },
+      "confirmed_by_card": {
+        "27000002": 1,
+        "26000054": 1,
+        "26000053": 1,
+        "26000056": 1
+      },
+      "rotations": 4,
+      "actions": {
+        "sent": 4,
+        "accepted": 4,
+        "hand_confirmed": 4,
+        "evolution_charge_confirmed": 2
+      },
+      "clock_recoveries": 0,
+      "skills": []
+    },
+    {
+      "run": "independent-20261213-013805",
+      "apk": "2eb13b454d8406092c36796222ebd79832b578dec8f9394e3e3945bf872f5561",
+      "events_sha256": "d07cfb4cd5d33142a3216920cb4c8de678b2a2e3f2a2b3af169da6e5148e331f",
+      "reader_sha256": "095ba6eb96b6057096acbf9051b2e22b1d6969f0dc6aaa693237fb87eeeb7e71",
+      "mode": "execute",
+      "limit": 1,
+      "frames": 42,
+      "decisions": 0,
+      "outcome": "action_limit",
+      "terminal": null,
+      "pending": false,
+      "attempts": 1,
+      "receipts": {
+        "submitted": 1
+      },
+      "confirmed_by_card": {
+        "203000023": 1
+      },
+      "rotations": 0,
+      "actions": {
+        "sent": 1,
+        "accepted": 1,
+        "ability_confirmed": 1
+      },
+      "clock_recoveries": 0,
+      "skills": [
+        {
+          "card": 203000023,
+          "charges": [
+            1,
+            0
+          ],
+          "phase": "active",
+          "ack_tick": 189,
+          "confirmed_tick": 214
+        }
+      ]
+    }
+  ]
+}

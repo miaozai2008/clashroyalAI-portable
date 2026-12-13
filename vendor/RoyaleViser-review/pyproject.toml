@@ -1,0 +1,73 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "royaleviser"
+version = "0.1.2"
+description = "RoyaleViser: an out-of-process viewer for Clash Royale battles - recorded matches, RoyaleSim traces and a running engine"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = [
+    # pygame-ce, the community edition: it installs as `import pygame`, the same API, and has
+    # wheels for Python 3.14, which pygame does not. Do not install both; they share the name.
+    "pygame-ce>=2.5.8",
+    "msgspec>=0.19",
+    "numpy>=2.0",
+]
+# Also needed, but not on PyPI: royalegym (the trace format, the engine-side publisher and the
+# arena geometry), installed editable from the sibling checkout ../RoyaleGym by the workspace
+# recipe in README.md. Only TraceSource, Publisher / frame_from_state and the arena drawing
+# import it; the model, the theme, CaptureSource and StreamSource do not. RoyaleLive is never
+# imported: RoyaleLive imports this package instead.
+
+[project.scripts]
+royaleviser = "royaleviser.__main__:cli"
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.16",
+]
+# royaleviser.capture writes .png with nothing but this package; .mp4 and .gif are encoded by
+# the ffmpeg binary imageio-ffmpeg ships, so nobody needs a video encoder to look at a frame.
+media = [
+    "imageio-ffmpeg>=0.5",
+]
+
+[tool.setuptools]
+packages = ["royaleviser"]
+
+[tool.setuptools.package-data]
+royaleviser = ["cards.json"]  # the live client's card table (a copy of RoyaleLive's)
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+pythonpath = ["."]
+addopts = "-ra --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["royaleviser", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["RUF001", "RUF002", "RUF003", "SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+# A VENDORED copy, kept byte-identical to the original in the cross-repo harness so the
+# copies in the four public repos can be diffed against each other and against it. Every
+# public repo carries its own, because a guard that lives only in the private repo cannot
+# run for an outside contributor, who is the reader it protects. Reformatting it to this
+# repo's line length would make that diff noisy for no behaviour change, so the line
+# length is waived here and nothing else is.
+"tests/_shell_fences.py" = ["E501"]
+# The second vendored copy, same rule and same reason. It needs SIM102 as well as E501; the
+# waiver is what widens, never the file, because the moment a copy is edited to satisfy a
+# linter the diff against the original stops showing drift and starts showing style.
+"tests/_doc_links.py" = ["E501", "SIM102", "UP037"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["royaleviser", "royalegym"]

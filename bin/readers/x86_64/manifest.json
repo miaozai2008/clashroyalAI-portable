@@ -1,0 +1,20 @@
+{
+  "schema": "firstlight-tower-reader-build/1",
+  "source_sha256": "f34b205c39a50a242d168ac1348247682447a51504ada0275c15fa3d7204ebc7",
+  "fast_state_include_sha256": "7a217d3d4b885473950b41f08d4da5e4f3f1d438861e7f998a4242a456e054bb",
+  "public_motion_include_sha256": "ecda09c263e38532c738ab378d8b396ef9a542f1f14d46a4e8f467a9e5e13c5b",
+  "clashmaster_public_include_sha256": "eea7d848487026fffdf349011d5afaa29811a214ae60b2860ff5cfbb1f745ba7",
+  "clashmaster_evolution_include_sha256": "c4af0373cfb4d4007db4ead5ebf3377163df9aef50b22c04290037c7e674ba95",
+  "clashmaster_result_include_sha256": "fb5b1fa05417ea8547e159cd1f13fb96b4b970076e6a6622cbc4dd85676c63a6",
+  "evolution_schema": "firstlight-evolution/1",
+  "hero_loadout_schema": "firstlight-hero-loadout/1",
+  "terminal_schema": "firstlight-terminal/1",
+  "hero_registry_include_sha256": "6f6fffb6a9540914ec7742f219c0c412501d1a8a85da552da6acee4350a747d9",
+  "hero_membership_include_sha256": "6d3f0aa44266460288cfb5ed1b4837d63231916dada770213bf1aa153575078b",
+  "binary_sha256": "85ee29731857cccb0af75493464f7b24aeb1be74d0795084a94e9f971fc82d34",
+  "abi": "x86_64-linux-android31",
+  "target_libg_sha256": "0b580222e5a3502cf153bb5e6297ec32d2b154b605b777c74873dd75722e4eaa",
+  "target_build_id": "179ac4bd38c205bc5041d372a79f1c2f929b1c30",
+  "runtime_validated": true,
+  "runtime_validation_evidence": "docs/evidence/player-view-gate.json"
+}
